@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM node:24.23.0-alpine
+FROM node:26.14.0-alpine
 
 ENV \
     NODE_ENV=production
