@@ -21,7 +21,7 @@ require (
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/ogen-go/ogen v1.27.0
 	github.com/paulmach/orb v0.15.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/stretchr/testify v1.12.1
 	github.com/swaggo/fiber-swagger v1.3.1-0.20250217163408-2de6d674e0ae
 	github.com/swaggo/swag/v2 v2.0.0-rc6
